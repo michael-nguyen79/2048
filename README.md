@@ -36,3 +36,7 @@ You can find the same information in the [contributing guide.](https://github.co
 
 ## Donations
 I made this in my spare time, and it's hosted on GitHub (which means I don't have any hosting costs), but if you enjoyed the game and feel like buying me coffee, you can donate at my BTC address: `1Ec6onfsQmoP9kkL3zkpB6c5sA4PVcXU2i`. Thank you very much!
+
+## Funny Games release channel
+
+The `R2 release` workflow checks and builds the game once, freezes its exact release prefix, smoke-tests an object-store-style server, and uploads the artifact. Only a trusted default-branch push publishes to the game-specific R2 bucket. Production AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY secrets are environment-scoped to one bucket. Uploads do not automatically promote the portal catalog; review and pin the ready receipt in the control repository. Complete versioned entrypoints end in `index.html`; old releases are retained for rollback and installed PWAs.

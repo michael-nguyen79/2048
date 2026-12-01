@@ -1,0 +1,5 @@
+Clear Sans
+Copyright (c) 2012 Intel Corporation.
+Licensed under the Apache License, Version 2.0; see LICENSE.txt in this directory.
+Source: https://github.com/intel/clear-sans
+Existing webfont files are retained without modification.
